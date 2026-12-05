@@ -7,3 +7,7 @@ $${\color{pink}hello}$$
 
 
 ![](https://komarev.com/ghpvc/?username=Ode-2-joy-9&color=green)
+
+
+my interest
+$${\color{pink}2000s,Nostalgic,earlyinternet,childhood,Dw,Gnb,Vocaloid,Numberblocks,Ultrakill,crk/crob,ch/cb,Alanbecker, etc}$$
